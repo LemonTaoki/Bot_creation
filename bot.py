@@ -15,8 +15,8 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"
-STORAGE_GROUP_ID = -100123456789  # Apna private group ID daalo
+BOT_TOKEN = "8922201899:AAGjdUFCdOFOYSuuGDlxPoxmfA3hVJP8tSw"
+STORAGE_GROUP_ID = -1003978690881  # Apna private group ID daalo
 
 # ─────────────────────────────────────────────
 # /start command
